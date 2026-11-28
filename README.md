@@ -4,7 +4,7 @@ A small 3D Spider-Man-style movement prototype built with **Rust** and **Bevy 0.
 
 ## Inspiration
 
-Inspired by *Spider-Man 2* (2004) fluid traversal through a city. This project is a compact prototype rather than a true recreation: it experiments with the feel of web-based movement, building-to-building traversal, wall-running, and wall-crawling.
+Inspired by [*Spider-Man 2*](https://en.wikipedia.org/wiki/Spider-Man_2_(2004_video_game)) (2004) fluid traversal through a city. This project is a compact prototype rather than a true recreation: it experiments with the feel of web-based movement, building-to-building traversal, wall-running, and wall-crawling.
 
 ## Current scope
 
