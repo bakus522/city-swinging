@@ -1,0 +1,28 @@
+# Rust build output
+/target/
+
+# Cargo lock (keep for applications; uncomment for libraries if desired)
+# Cargo.lock
+
+# Rust backup files
+*.rs.bk
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
